@@ -1,0 +1,334 @@
+msbuild 버전 17.14.23+b0019275e(.NET Framework용)
+
+  glfw.vcxproj -> D:\github\vulkan-win64\GLBViewer\build\_deps\glfw-build\src\Release\glfw3.lib
+  glm.vcxproj -> D:\github\vulkan-win64\GLBViewer\build\_deps\glm-build\glm\Release\glm.lib
+  imgui_lib.vcxproj -> D:\github\vulkan-win64\GLBViewer\build\Release\imgui_lib.lib
+  tinygltf.vcxproj -> D:\github\vulkan-win64\GLBViewer\build\_deps\tinygltf-build\Release\tinygltf.lib
+  main.cpp
+D:\github\vulkan-win64\GLBViewer\src\main.cpp(1,1): warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+D:\github\vulkan-win64\GLBViewer\build\_deps\glfw-src\include\GLFW\glfw3.h(3173,1): warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(104,15): error C2065: 'CALLBACK': undeclared identifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(104,25): error C2065: 'LPFNPSPCALLBACKA': undeclared identifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(104,9): error C2513: 'int': no variable declared before '=' [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(104,42): error C2143: syntax error: missing ';' before '(' [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(104,48): error C2146: syntax error: missing ')' before identifier 'hwnd' [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(104,48): error C2146: syntax error: missing ';' before identifier 'hwnd' [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(104,93): error C2059: syntax error: ')' [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(105,24): error C2143: syntax error: missing ')' before '*' [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(105,24): error C2143: syntax error: missing ';' before '*' [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(105,41): error C2059: syntax error: ')' [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(105,48): error C2146: syntax error: missing ')' before identifier 'hwnd' [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(140,24): error C2146: syntax error: missing ';' before identifier 'PROPSHEETPAGE_RESOURCE' [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(198,5): error C3646: 'dwSize': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(198,5): error C3646: 'dwFlags': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(198,5): error C3646: 'hInstance': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(198,5): error C3646: 'pszTemplate': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(198,5): error C3646: 'pResource': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(198,5): error C3646: 'hIcon': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(198,5): error C3646: 'pszIcon': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(198,5): error C3646: 'pszTitle': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(198,5): error C3646: 'pfnDlgProc': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(198,5): error C3646: 'lParam': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(198,5): error C3646: 'pfnCallback': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(204,5): error C3646: 'dwSize': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(204,5): error C3646: 'dwFlags': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(204,5): error C3646: 'hInstance': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(204,5): error C3646: 'pszTemplate': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(204,5): error C3646: 'pResource': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(204,5): error C3646: 'hIcon': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(204,5): error C3646: 'pszIcon': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(204,5): error C3646: 'pszTitle': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(204,5): error C3646: 'pfnDlgProc': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(204,5): error C3646: 'lParam': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(204,5): error C3646: 'pfnCallback': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(206,22): error C3646: 'pszHeaderTitle': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(207,22): error C3646: 'pszHeaderSubTitle': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(213,5): error C3646: 'dwSize': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(213,5): error C3646: 'dwFlags': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(213,5): error C3646: 'hInstance': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  vulkan_context.cpp
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(213,5): error C3646: 'pszTemplate': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(213,5): error C3646: 'pResource': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(213,5): error C3646: 'hIcon': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(213,5): error C3646: 'pszIcon': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(213,5): error C3646: 'pszTitle': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(213,5): error C3646: 'pfnDlgProc': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(213,5): error C3646: 'lParam': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(213,5): error C3646: 'pfnCallback': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(215,22): error C3646: 'pszHeaderTitle': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(216,22): error C3646: 'pszHeaderSubTitle': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(218,22): error C3646: 'hActCtx': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(225,5): error C3646: 'dwSize': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(225,5): error C3646: 'dwFlags': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(225,5): error C3646: 'hInstance': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(225,5): error C3646: 'pszTemplate': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(225,5): error C3646: 'pResource': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(225,5): error C3646: 'hIcon': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(225,5): error C3646: 'pszIcon': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(225,5): error C3646: 'pszTitle': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(225,5): error C3646: 'pfnDlgProc': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(225,5): error C3646: 'lParam': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(225,5): error C3646: 'pfnCallback': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(227,22): error C3646: 'pszHeaderTitle': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(228,22): error C3646: 'pszHeaderSubTitle': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(230,22): error C3646: 'hActCtx': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(234,21): error C3646: 'hbmHeader': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(235,21): error C3646: 'pszbmHeader': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(244,5): error C3646: 'dwSize': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(244,5): error C3646: 'dwFlags': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(244,5): error C3646: 'hInstance': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(244,5): error C3646: 'pszTemplate': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(244,5): error C3646: 'pResource': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(244,5): error C3646: 'hIcon': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(244,5): error C3646: 'pszIcon': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(244,5): error C3646: 'pszTitle': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(244,5): error C3646: 'pfnDlgProc': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(244,5): error C3646: 'lParam': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(244,5): error C3646: 'pfnCallback': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(250,5): error C3646: 'dwSize': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(250,5): error C3646: 'dwFlags': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(250,5): error C3646: 'hInstance': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(250,5): error C3646: 'pszTemplate': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(250,5): error C3646: 'pResource': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(250,5): error C3646: 'hIcon': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(250,5): error C3646: 'pszIcon': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(250,5): error C3646: 'pszTitle': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(250,5): error C3646: 'pfnDlgProc': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(250,5): error C3646: 'lParam': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(250,5): error C3646: 'pfnCallback': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(252,23): error C3646: 'pszHeaderTitle': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(253,23): error C3646: 'pszHeaderSubTitle': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(259,5): error C3646: 'dwSize': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(259,5): error C3646: 'dwFlags': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(259,5): error C3646: 'hInstance': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(259,5): error C3646: 'pszTemplate': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(259,5): error C3646: 'pResource': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(259,5): error C3646: 'hIcon': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(259,5): error C3646: 'pszIcon': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(259,5): error C3646: 'pszTitle': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(259,5): error C3646: 'pfnDlgProc': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(259,5): error C3646: 'lParam': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(259,5): error C3646: 'pfnCallback': unknown override specifier [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\prsht.h(259,5): error C1003: error count exceeds 100; stopping compilation [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/main.cpp')
+  
+D:\github\vulkan-win64\GLBViewer\src\vulkan_context.cpp(1,1): warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+D:\github\vulkan-win64\GLBViewer\build\_deps\glfw-src\include\GLFW\glfw3.h(3173,1): warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+  (compiling source file '../src/vulkan_context.cpp')
+  
+D:\github\vulkan-win64\GLBViewer\src\vulkan_context.cpp(423,42): error C2079: 'attachments' uses undefined class 'std::array<VkAttachmentDescription,2>' [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+D:\github\vulkan-win64\GLBViewer\src\vulkan_context.cpp(423,56): error C2440: 'initializing': cannot convert from 'initializer list' to 'int' [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+      D:\github\vulkan-win64\GLBViewer\src\vulkan_context.cpp(423,56):
+      The initializer contains too many elements
+  
+D:\github\vulkan-win64\GLBViewer\src\vulkan_context.cpp(468,32): error C2079: 'attachments' uses undefined class 'std::array<VkImageView,2>' [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+D:\github\vulkan-win64\GLBViewer\src\vulkan_context.cpp(468,46): error C2440: 'initializing': cannot convert from 'initializer list' to 'int' [D:\github\vulkan-win64\GLBViewer\build\GLBViewer.vcxproj]
+      D:\github\vulkan-win64\GLBViewer\src\vulkan_context.cpp(468,46):
+      The initializer contains too many elements
+  
+  Generating Code...
+  loader_example.vcxproj -> D:\github\vulkan-win64\GLBViewer\build\_deps\tinygltf-build\Release\loader_example.exe

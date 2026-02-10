@@ -1,0 +1,36 @@
+# Build directories
+build/
+out/
+cmake-build-*/
+
+# IDE
+.vs/
+.vscode/
+*.suo
+*.user
+*.sln.docstates
+*.vcxproj.user
+
+# Compiled shaders
+*.spv
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Binaries
+*.exe
+*.dll
+*.lib
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+
+# Dependencies (FetchContent)
+_deps/
+
+# Assets (optional — uncomment if you don't want to track GLB files)
+# assets/*.glb
